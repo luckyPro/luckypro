@@ -1,30 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
-                android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
-            </gradient>
-        </aapt:attr>
-    </path>
+
+    <!-- 耳机头梁 -->
     <path
-        android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31,56 A23,23 0 0,1 77,56 L72.5,56 A18.5,18.5 0 0,0 35.5,56 Z" />
+
+    <!-- 左耳罩 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M35.5,53 L37.5,53 Q42,53 42,57.5 L42,67.5 Q42,72 37.5,72 L35.5,72 Q31,72 31,67.5 L31,57.5 Q31,53 35.5,53 Z" />
+
+    <!-- 右耳罩 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70.5,53 L72.5,53 Q77,53 77,57.5 L77,67.5 Q77,72 72.5,72 L70.5,72 Q66,72 66,67.5 L66,57.5 Q66,53 70.5,53 Z" />
+
+    <!-- 中间声波/均衡器装饰条 -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M48.5,59.5 C49.3,59.5 50,60.2 50,61 L50,67 C50,67.8 49.3,68.5 48.5,68.5 C47.7,68.5 47,67.8 47,67 L47,61 C47,60.2 47.7,59.5 48.5,59.5 Z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M54,54.5 C54.8,54.5 55.5,55.2 55.5,56 L55.5,67 C55.5,67.8 54.8,68.5 54,68.5 C53.2,68.5 52.5,67.8 52.5,67 L52.5,56 C52.5,55.2 53.2,54.5 54,54.5 Z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M59.5,57.5 C60.3,57.5 61,58.2 61,59 L61,67 C61,67.8 60.3,68.5 59.5,68.5 C58.7,68.5 58,67.8 58,67 L58,59 C58,58.2 58.7,57.5 59.5,57.5 Z" />
+
 </vector>

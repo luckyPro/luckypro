@@ -1,3 +1,77 @@
 <resources>
-    <string name="app_name">one new</string>
+    <string name="app_name">耳机控制器</string>
+
+    <!-- 设备选择页 -->
+    <string name="select_device_title">选择设备</string>
+    <string name="select_device_subtitle">选择要控制的耳机</string>
+    <string name="device_connected">已连接</string>
+    <string name="device_not_connected">未连接</string>
+    <string name="hint_bluetooth_permission">需要“附近的设备”权限来检测已连接的耳机，点此授权</string>
+    <string name="hint_bluetooth_off">蓝牙未开启，点此打开蓝牙设置</string>
+
+    <!-- 品牌与型号 -->
+    <string name="brand_oppo">OPPO</string>
+    <string name="brand_onemore">1MORE 万魔</string>
+    <string name="brand_anker">Anker Soundcore 安克</string>
+    <string name="model_oppo_enco_x3">Enco X3</string>
+    <string name="model_onemore_sonoflow">SonoFlow</string>
+    <string name="model_anker_aeroclip2">AeroClip 2</string>
+
+    <!-- 连接状态 -->
+    <string name="status_connecting">连接中…</string>
+    <string name="status_connected">已连接（模拟数据）</string>
+    <string name="status_disconnected">未连接</string>
+
+    <!-- 控制页分区 -->
+    <string name="section_battery">电量</string>
+    <string name="section_noise">降噪模式</string>
+    <string name="section_eq">音效</string>
+    <string name="section_more">更多设置</string>
+
+    <!-- 电量 -->
+    <string name="battery_left">左耳</string>
+    <string name="battery_right">右耳</string>
+    <string name="battery_case">充电盒</string>
+    <string name="battery_main">耳机</string>
+
+    <!-- 降噪模式 -->
+    <string name="noise_anc">降噪</string>
+    <string name="noise_transparency">通透</string>
+    <string name="noise_off">关闭</string>
+
+    <!-- 各型号 EQ 预设（待按真实协议核对） -->
+    <string-array name="eq_oppo_enco_x3">
+        <item>原声</item>
+        <item>低音增强</item>
+        <item>人声清晰</item>
+        <item>高音增强</item>
+    </string-array>
+    <string-array name="eq_onemore_sonoflow">
+        <item>原声</item>
+        <item>低音增强</item>
+        <item>人声</item>
+        <item>古典</item>
+        <item>流行</item>
+    </string-array>
+    <string-array name="eq_anker_aeroclip2">
+        <item>Soundcore 招牌音效</item>
+        <item>低音增强</item>
+        <item>人声增强</item>
+        <item>高音增强</item>
+    </string-array>
+
+    <!-- 各型号开关项（待按真实协议核对） -->
+    <string-array name="toggles_oppo_enco_x3">
+        <item>游戏模式</item>
+        <item>双设备连接</item>
+        <item>佩戴检测</item>
+    </string-array>
+    <string-array name="toggles_onemore_sonoflow">
+        <item>LDAC 高清音质</item>
+        <item>双设备连接</item>
+    </string-array>
+    <string-array name="toggles_anker_aeroclip2">
+        <item>游戏模式</item>
+        <item>双设备连接</item>
+    </string-array>
 </resources>
