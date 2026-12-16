@@ -4,6 +4,8 @@ import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothManager;
 import android.content.Intent;
+import android.graphics.ColorMatrix;
+import android.graphics.ColorMatrixColorFilter;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
@@ -31,6 +33,13 @@ import java.util.Map;
 public class MainActivity extends AppCompatActivity implements ConnectedDeviceMonitor.Listener {
 
     private static final float DISABLED_ALPHA = 0.4f;
+    private static final ColorMatrixColorFilter GRAYSCALE_FILTER = createGrayscaleFilter();
+
+    private static ColorMatrixColorFilter createGrayscaleFilter() {
+        ColorMatrix matrix = new ColorMatrix();
+        matrix.setSaturation(0f);
+        return new ColorMatrixColorFilter(matrix);
+    }
 
     private final Map<DeviceModel, View> itemViews = new EnumMap<>(DeviceModel.class);
     private Map<DeviceModel, BluetoothDevice> connected = Collections.emptyMap();
@@ -81,6 +90,12 @@ public class MainActivity extends AppCompatActivity implements ConnectedDeviceMo
     }
 
     @Override
+    protected void onResume() {
+        super.onResume();
+        monitor.refreshNow();
+    }
+
+    @Override
     protected void onStop() {
         monitor.stop();
         super.onStop();
@@ -97,7 +112,10 @@ public class MainActivity extends AppCompatActivity implements ConnectedDeviceMo
             boolean isConnected = connected.containsKey(e.getKey());
             View item = e.getValue();
             item.setEnabled(isConnected);
+            item.setClickable(isConnected);
             item.findViewById(R.id.deviceContent).setAlpha(isConnected ? 1f : DISABLED_ALPHA);
+            ImageView thumb = item.findViewById(R.id.deviceThumb);
+            thumb.setColorFilter(isConnected ? null : GRAYSCALE_FILTER);
             ((TextView) item.findViewById(R.id.deviceStatus)).setText(
                     isConnected ? R.string.device_connected : R.string.device_not_connected);
         }
