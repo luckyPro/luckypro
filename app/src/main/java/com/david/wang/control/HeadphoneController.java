@@ -21,4 +21,8 @@ public interface HeadphoneController {
     void setEqPreset(int index);
 
     void setToggle(int index, boolean enabled);
+
+    /** 设置 10 段自定义 EQ（每段范围 -6 ~ +6，对应 -3.0 ~ +3.0 dB）。 */
+    default void setCustomEq(int[] steps) {
+    }
 }

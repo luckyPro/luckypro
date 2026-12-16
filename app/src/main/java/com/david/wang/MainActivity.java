@@ -19,9 +19,13 @@ import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 
 import com.david.wang.bluetooth.ConnectedDeviceMonitor;
 import com.david.wang.device.DeviceModel;
+import com.google.android.material.appbar.MaterialToolbar;
 
 import java.util.Collections;
 import java.util.EnumMap;
@@ -59,6 +63,18 @@ public class MainActivity extends AppCompatActivity implements ConnectedDeviceMo
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        MaterialToolbar toolbar = findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
+        View scrollView = findViewById(R.id.scrollView);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.rootLayout), (v, insets) -> {
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            toolbar.setPadding(bars.left, bars.top, bars.right, 0);
+            toolbar.getLayoutParams().height = getResources().getDimensionPixelSize(
+                    androidx.appcompat.R.dimen.abc_action_bar_default_height_material) + bars.top;
+            scrollView.setPadding(bars.left, 0, bars.right, bars.bottom);
+            return insets;
+        });
 
         bluetoothHint = findViewById(R.id.bluetoothHint);
         bluetoothHint.setOnClickListener(v -> onHintClicked());
